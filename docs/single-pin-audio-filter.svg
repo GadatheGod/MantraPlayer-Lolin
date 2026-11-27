@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title description">
+  <title id="title">LOLIN D1 mini single-pin audio filter</title>
+  <desc id="description">GPIO3 goes through a 1 kilohm resistor to a filter node with a 22 nanofarad capacitor to ground. A 1 microfarad non-polar capacitor couples the filtered signal to two separate 2.2 kilohm resistors, which feed the stereo jack tip and ring. The sleeve connects to LOLIN ground.</desc>
+  <rect width="1000" height="520" fill="#f3f7fb"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#152c42">
+    <text x="48" y="60" font-size="30" font-weight="700">LOLIN D1 mini → powered speakers</text>
+    <text x="48" y="91" font-size="17">Single-pin audio filter · mono signal to both channels of a 3.5 mm AUX jack</text>
+    <rect x="40" y="121" width="920" height="310" rx="14" fill="#fff" stroke="#9db2c8"/>
+    <text x="63" y="158" font-size="17" font-weight="700">LOLIN D1 mini</text>
+    <text x="767" y="158" font-size="17" font-weight="700">3.5 mm stereo jack</text>
+    <g fill="none" stroke="#185b87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M172 212 H208 L216 202 L228 222 L240 202 L252 222 L264 202 L276 222 L284 212 H446
+               M446 192 V232 M458 192 V232 M458 212 H566 V296
+               M566 212 H630 L638 202 L650 222 L662 202 L674 222 L686 202 L698 222 L706 212 H767
+               M566 296 H630 L638 286 L650 306 L662 286 L674 306 L686 286 L698 306 L706 296 H767
+               M350 212 V280 M330 280 H370 M330 292 H370 M350 292 V375
+               M172 375 H767"/>
+      <circle cx="172" cy="212" r="5" fill="#fff"/>
+      <circle cx="172" cy="375" r="5" fill="#fff"/>
+      <circle cx="767" cy="212" r="5" fill="#fff"/>
+      <circle cx="767" cy="296" r="5" fill="#fff"/>
+      <circle cx="767" cy="375" r="5" fill="#fff"/>
+    </g>
+    <g fill="#185b87">
+      <circle cx="350" cy="212" r="5"/>
+      <circle cx="350" cy="375" r="5"/>
+      <circle cx="566" cy="212" r="5"/>
+    </g>
+    <g font-size="17">
+      <text x="63" y="218">RX / GPIO3</text>
+      <text x="63" y="381">GND</text>
+      <text x="246" y="184" text-anchor="middle">R1 · 1 kΩ</text>
+      <text x="452" y="169" text-anchor="middle">C2 · 1 µF</text>
+      <text x="452" y="259" text-anchor="middle" font-size="14">non-polar</text>
+      <text x="310" y="280" text-anchor="end">C1</text>
+      <text x="310" y="304" text-anchor="end">22 nF</text>
+      <text x="668" y="184" text-anchor="middle">R2 · 2.2 kΩ</text>
+      <text x="668" y="268" text-anchor="middle">R3 · 2.2 kΩ</text>
+      <text x="785" y="218">Tip · left</text>
+      <text x="785" y="302">Ring · right</text>
+      <text x="785" y="381">Sleeve · ground</text>
+    </g>
+    <text x="48" y="466" font-size="17" font-weight="700">Requires single-pin audio firmware. The current I²S firmware will not work with this circuit.</text>
+    <text x="48" y="494" font-size="16">Connect the jack only to the speakers’ AUX input. The speakers use their own power supply.</text>
+  </g>
+</svg>
